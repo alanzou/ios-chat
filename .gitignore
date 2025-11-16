@@ -1,0 +1,60 @@
+# Ignore environment files
+.env
+.env.local
+.env.production
+
+# Ignore Xcode build files
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/project.xcworkspace/
+*.xcworkspace/*
+!*.xcworkspace/contents.xcworkspacedata
+!*.xcworkspace/xcshareddata/
+
+# Ignore build artifacts
+build/
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Ignore Swift Package Manager
+.build/
+Package.resolved
+
+# Ignore user data
+*.xcuserdata/
+*.xcuserstate
+project.xcworkspace/xcuserdata/
+
+# Ignore configuration files with sensitive data
+Config.xcconfig
+*.p12
+*.mobileprovision
+
+# Ignore logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ignore dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Ignore Supabase local development
+.supabase/
+.sb/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
